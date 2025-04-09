@@ -1,6 +1,10 @@
 // Connection to the WebsimSocket for database operations
 const room = new WebsimSocket();
 
+// Import React and ReactDOM
+import React from 'react';
+import ReactDOM from 'react-dom';
+
 // React component for the app
 const App = () => {
   const [loading, setLoading] = React.useState(true);
@@ -301,4 +305,3 @@ const App = () => {
 
 // Render the app
 ReactDOM.createRoot(document.getElementById('app')).render(<App />);
-
