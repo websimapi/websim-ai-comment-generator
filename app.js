@@ -3,7 +3,7 @@ const room = new WebsimSocket();
 
 // Import React and ReactDOM
 import React from 'react';
-import ReactDOM from 'react-dom';
+import ReactDOM from 'react-dom/client';
 
 // React component for the app
 const App = () => {
